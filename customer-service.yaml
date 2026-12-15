@@ -1,9 +1,6 @@
 spring:
   application:
     name: CustomerService
-  profiles:
-    active:
-      - dev
   datasource:
     url: jdbc:postgresql://localhost:5432/customer_db
     username: postgres
