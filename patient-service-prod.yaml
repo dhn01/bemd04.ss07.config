@@ -4,7 +4,7 @@ spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/patient-db
     username: postgres
-    password: fd89ad1ce7a8b093a2056588e3018d8f9918d621642d6c7475acf9329c2be7a9
+    password: '{cipher}fd89ad1ce7a8b093a2056588e3018d8f9918d621642d6c7475acf9329c2be7a9'
     driver-class-name: org.postgresql.Driver
   jpa:
     hibernate:
